@@ -106,11 +106,11 @@ function bandwidthClickHandler() {
     </div>
     <div>
       <h1>{{ $t("footer.socials") }}</h1>
-	  <a
+      <a
         href="https://forum.pretendo.network"
         target="_blank"
       >Forum</a>
-	  <a
+      <a
         href="https://discord.gg/pretendo"
         target="_blank"
       >Discord</a>
@@ -118,7 +118,7 @@ function bandwidthClickHandler() {
         href="https://twitter.com/PretendoNetwork/"
         target="_blank"
       >Twitter (X) </a>
-	  <a
+      <a
         href="https://www.reddit.com/r/pretendonetwork/"
         target="_blank"
       >Reddit</a>
@@ -130,7 +130,7 @@ function bandwidthClickHandler() {
         href="https://bsky.app/profile/pretendo.network"
         target="_blank"
       >Bluesky</a>
-	  <a
+      <a
         href="https://mastodon.pretendo.network/@pretendo"
         target="_blank"
         rel="me"
