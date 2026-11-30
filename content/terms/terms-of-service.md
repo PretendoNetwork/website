@@ -34,7 +34,7 @@ By creating a Pretendo Network ID ("PNID") account and by using Pretendo Network
 
 6. You are responsible for what happens on your account(s) or console(s). Pretendo Network reserves the right to restrict any user or console from accessing any part of the Network, in part or in its entirety, for any reason.
 
-7. You own the content you submit to Pretendo Network and any of its services. Pretendo Network reserves the right use or modify this content as deemed necessary for any reason.
+7. You own the content you submit to Pretendo Network and any of its services. Pretendo Network reserves the right to use or modify this content as deemed necessary for any reason.
 
 8. You may delete your account and all associated data anytime on the account landing page (https://pretendo.network/account).
 
@@ -44,7 +44,7 @@ By creating a Pretendo Network ID ("PNID") account and by using Pretendo Network
     * An unauthorized client, for example, may contain inaccuracies that affect others during online play, and in such cases we may take appropriate action as we would with any other violation of the Pretendo Network Online Services Code of Conduct as laid out above in Item (1).
         * The only unofficial clients we support are highly accurate, and well understood, emulators such as **Cemu** (for Wii U) and **Azahar** (for Nintendo 3DS).
 
-10. You submit feedback (issues, questions, opinions) to Pretendo Network via the appropriate GitHub repositories (https://github.com/PretendoNetwork) or the Pretendo Network Community Forum (https://forum.pretendo.network).
+10. You may submit feedback (issues, questions, opinions) to Pretendo Network via the appropriate GitHub repositories (https://github.com/PretendoNetwork) or the Pretendo Network Community Forum (https://forum.pretendo.network).
 
 This agreement can always be found online at the following URL:
 * https://pretendo.network/terms/terms-of-service
