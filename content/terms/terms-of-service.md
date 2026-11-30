@@ -1,10 +1,10 @@
 # Pretendo Network Terms of Service
 
-## Last updated: November 3, 2026
+## Last updated: November 30, 2026
 
 ## Agreements
 
-Pretendo Network is a free and open-source server replacement for Nintendo Network on the Nintedno Wii U and Nintendo 3DS family of systems.
+Pretendo Network is a free and open-source server replacement for Nintendo Network on the Nintendo Wii U and Nintendo 3DS family of systems.
 
 ### Donation Disclaimer
 
@@ -38,7 +38,7 @@ By creating a Pretendo Network ID ("PNID") account and by using Pretendo Network
 
 8. You may delete your account and all associated data anytime on the account landing page (https://pretendo.network/account).
 
-9. Pretendo Network is not responsible for any issues that may arise from the use of third-party services or any unauthorized/unsactioned clients. Any use of either is done at the user's own risk:
+9. Pretendo Network is not responsible for any issues that may arise from the use of third-party services or any unauthorized/unsanctioned clients. Any use of either is done at the user's own risk:
     * No third-party service is either endorsed or reviewed for quality or security. 
         * In such cases where console-unique data is sent to a third party service, it is possible that bad actors could use this data to impersonate your console.
     * An unauthorized client, for example, may contain inaccuracies that affect others during online play, and in such cases we may take appropriate action as we would with any other violation of the Pretendo Network Online Services Code of Conduct as laid out above in Item (1).
