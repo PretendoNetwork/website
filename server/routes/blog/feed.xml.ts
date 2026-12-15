@@ -18,8 +18,13 @@ export default defineEventHandler(async (event) => {
 		favicon: 'http://pretendo.network/favicon.ico',
 		copyright: 'Pretendo Network',
 		feedLinks: {
-			atom: 'https://pretendo.network/blog/feed.xml'
+			rss: 'https://pretendo.network/blog/feed.xml'
 		}
+	});
+
+	feed.addExtension({
+		name: '_attributes',
+		objects: { 'xmlns:dc': 'http://purl.org/dc/elements/1.1/' }
 	});
 
 	posts.forEach((post) => {
@@ -28,13 +33,11 @@ export default defineEventHandler(async (event) => {
 			id: post.path,
 			link: `https://pretendo.network${post.path}`,
 			description: post.caption,
-			author: [
-				{
-					name: post.author
-				}
+			extensions: [
+				{ name: 'dc:creator', objects: { _text: post.author } }
 			],
 			date: new Date(post.date),
-			image: `https://pretendo.network${post.cover_image}`
+			image: new URL(post.cover_image, 'https://pretendo.network').href
 		});
 	});
 
