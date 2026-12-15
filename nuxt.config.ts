@@ -33,7 +33,8 @@ export default defineNuxtConfig({
 	},
 
 	routeRules: {
-		'/docs': { redirect: '/docs/welcome' }
+		'/docs': { redirect: '/docs/welcome' },
+		'/.well-known/change-password': { redirect: '/account' }
 	},
 
 	runtimeConfig: {
