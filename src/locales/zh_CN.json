@@ -77,7 +77,7 @@
 			},
 			{
 				"question": "Pretendo Network 会支持 Wii/Switch 吗？",
-				"answer": "Wii 已经有了由 <a href=\"https://wiimmfi.de/\" target=\"_blank\">Wiimmfi</a> 提供的替代服务器。而 Switch 平台是收费的，并且与 Nintendo Network 系统差异非常大，目前没有支持的计划。"
+				"answer": "Wii 已经有了由 <a href=\"https://wiimmfi.de/\" target=\"_blank\">Wiimmfi</a> 提供的替代服务器。而 Switch 平台是收费的，并且与 Nintendo Network 系统差异非常大，当前没有支持的计划。"
 			},
 			{
 				"question": "我需要破解主机才能连接吗？",
@@ -270,10 +270,10 @@
 				"noDiscordLinked": "没有绑定 Discord 账号。",
 				"linkDiscord": "绑定 Discord 账号",
 				"newsletter": "电子报告",
-				"no_newsletter_notice": "电子报告目前不可用，请稍后再来查看。",
+				"no_newsletter_notice": "电子报告当前不可用，请稍后再来查看。",
 				"userSettings": "用户设置",
-				"no_signins_notice": "目前没有任何登录历史。请稍后再试！",
-				"no_edit_from_dashboard": "目前无法从网站修改 PNID 设置。请通过已绑定的主机上修改用户设置。",
+				"no_signins_notice": "当前没有任何登录历史。请稍后再试！",
+				"no_edit_from_dashboard": "当前无法从网站修改 PNID 设置。请通过已绑定的主机上修改用户设置。",
 				"region": "地区"
 			},
 			"upgrade": "升级账号",
@@ -304,7 +304,7 @@
 			"passwordModal": {
 				"title": "更改密码",
 				"caption": "输入你的新密码。",
-				"oldPassword": "目前密码",
+				"oldPassword": "当前密码",
 				"newPassword": "新密码",
 				"newPasswordConfirm": "确认新密码",
 				"successNotice": "密码已成功更新"
