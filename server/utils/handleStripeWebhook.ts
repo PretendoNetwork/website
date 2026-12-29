@@ -184,7 +184,7 @@ export async function handleStripeEvent(event: H3Event, stripe: Stripe, webhook:
 
 		if (product.metadata.beta === 'true') {
 			if (subscription.status === 'active') {
-				if (pnid.access_level < 2) { // * Only change access level if not staff member
+				if (pnid.access_level !== -1 && pnid.access_level < 2) { // * Only change access level if not staff member and not banned
 					updateData.access_level = 1;
 					updateData.server_access_level = 'test';
 				}
@@ -197,7 +197,7 @@ export async function handleStripeEvent(event: H3Event, stripe: Stripe, webhook:
 			} else {
 				// * Assume any status other than active means payment has not been fulfilled
 				// * Once the payment goes through, status should update to active
-				if (pnid.access_level < 2) { // * Only change access level if not staff member
+				if (pnid.access_level !== -1 && pnid.access_level < 2) { // * Only change access level if not staff member and not banned
 					updateData.access_level = 0;
 					updateData.server_access_level = 'prod';
 				}

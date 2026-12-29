@@ -29,6 +29,9 @@ export default defineEventHandler(async (event): Promise<ApiAccountCheckoutLink>
 	if (auth.accessLevel >= 2) {
 		throw createApiError('STAFF_NO_DONATE');
 	}
+	if (auth.accessLevel === -1) {
+		throw createApiError('BANNED_NO_DONATE');
+	}
 	await papr.Pnid.updateOne({ pid: auth.pid }, {
 		$set: {
 			'connections.stripe.customer_id': customer.id,

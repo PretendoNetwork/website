@@ -15,8 +15,8 @@ export default defineEventHandler(async (event): Promise<void> => {
 	await stripe.subscriptions.cancel(auth.stripeSubscriptionId);
 
 	let newAccessLevel = 0;
-	if (auth.accessLevel >= 2) {
-		newAccessLevel = auth.accessLevel; // Staff shouldn't be downgraded on unsubscribe
+	if (auth.accessLevel === -1 || auth.accessLevel >= 2) {
+		newAccessLevel = auth.accessLevel; // Staff/banned shouldn't be changed on unsubscribe
 	}
 
 	await papr.Pnid.updateOne({ pid: auth.pid }, {
